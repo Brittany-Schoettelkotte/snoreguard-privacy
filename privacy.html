@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnoreGuard – Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #ffffff;
+      padding: 0 16px;
+    }
+
+    .wrapper {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 0 80px;
+    }
+
+    .app-name {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1F4E79;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #1F4E79;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 40px;
+    }
+
+    .summary-box {
+      background: #DEEAF1;
+      border-left: 4px solid #1F4E79;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 40px;
+      font-size: 15px;
+      color: #1a1a1a;
+    }
+
+    .summary-box strong {
+      color: #1F4E79;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1F4E79;
+      margin-top: 44px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #2E75B6;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: #333;
+    }
+
+    ul {
+      margin: 8px 0 14px 20px;
+      color: #333;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e8e8e8;
+      margin: 48px 0 0;
+    }
+
+    .footer {
+      margin-top: 16px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    a {
+      color: #1F4E79;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 26px; }
+      h2 { font-size: 18px; }
+      .wrapper { padding: 40px 0 60px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <div class="app-name">SnoreGuard</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: May 2026 &nbsp;&middot;&nbsp; Last Updated: May 2026</p>
+
+    <div class="summary-box">
+      <strong>Summary:</strong> SnoreGuard does not collect, transmit, sell, or share your personal data. All data recorded by the app stays on your device. The only way any data leaves your phone is when you explicitly tap &lsquo;Export CSV&rsquo; &mdash; at which point you choose where it goes.
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>SnoreGuard is developed and operated by Brittany Schoettelkotte, an individual developer based in Indiana, United States. For privacy-related questions, contact: <a href="mailto:[your-email]">[your-email]</a>.</p>
+
+    <h2>2. What Data the App Accesses</h2>
+
+    <h3>2.1 Microphone</h3>
+    <p>SnoreGuard uses your iPhone&rsquo;s microphone to listen for snoring sounds during monitoring sessions. Audio is processed in real time on your device. Raw audio is never recorded, stored, or transmitted. Only derived data &mdash; signal amplitude measurements and detection event metadata &mdash; is retained.</p>
+
+    <h3>2.2 Data Logged During Sessions</h3>
+    <p>SnoreGuard logs the following event metadata during monitoring sessions:</p>
+    <ul>
+      <li>Timestamps of detected snoring events</li>
+      <li>Signal amplitude (RMS) levels at time of detection</li>
+      <li>Detection settings in use at time of each event (amplitude threshold, frequency ratio, burst window, cooldown duration)</li>
+      <li>Outcome observation data (whether snoring resumed within 30 or 120 seconds of a trigger)</li>
+      <li>Session identifiers and user-entered participant IDs</li>
+    </ul>
+    <p>This data is stored locally on your device using the device file system. It is not transmitted anywhere.</p>
+
+    <h3>2.3 Settings</h3>
+    <p>User-entered settings (participant ID, couple ID, and detection thresholds) are stored locally on your device using AsyncStorage. This data never leaves your device.</p>
+
+    <h2>3. What We Do Not Collect</h2>
+    <ul>
+      <li>We do not collect your name, email address, or any personally identifying information beyond what you voluntarily enter in the User ID and Couple ID fields.</li>
+      <li>We do not record or store raw audio.</li>
+      <li>We do not use analytics, crash reporting, or any third-party SDKs that transmit data.</li>
+      <li>We do not use advertising networks or sell data to third parties.</li>
+      <li>We do not access your location, contacts, camera, or any data source other than the microphone during active monitoring sessions.</li>
+    </ul>
+
+    <h2>4. How Data Leaves Your Device</h2>
+    <p>The only way data leaves your device is when you explicitly tap the &lsquo;Export CSV&rsquo; button. This opens the native iOS share sheet, and you choose where to send the file &mdash; email, AirDrop, cloud storage, or any other destination you select. SnoreGuard has no involvement in or visibility into where you send that file.</p>
+
+    <h2>5. Data Retention</h2>
+    <p>Session data is stored on your device for as long as you use the app. Tapping &lsquo;Reset&rsquo; clears the current session data from the app. Deleting the app removes all locally stored data.</p>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>SnoreGuard is not directed at children under the age of 13 and does not knowingly collect any information from children. The app is intended for adult use only.</p>
+
+    <h2>7. Indiana Privacy Rights</h2>
+    <p>Indiana residents have rights under the Indiana Consumer Data Protection Act (ICDPA), including the right to know what personal data is collected about them and the right to request deletion. Because SnoreGuard does not collect or transmit personal data from your device, there is no data held by the developer to access or delete. If you have questions, contact: <a href="mailto:[your-email]">[your-email]</a>.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>If this policy changes, the updated version will be made available at the same URL with an updated effective date. Continued use of the app after any changes constitutes acceptance of the updated policy.</p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Brittany Schoettelkotte<br />
+      Indiana, United States<br />
+      <a href="mailto:[your-email]">[your-email]</a>
+    </p>
+
+    <hr />
+    <p class="footer">&copy; 2026 Brittany Schoettelkotte. All rights reserved.</p>
+
+  </div>
+</body>
+</html>
